@@ -1,0 +1,31 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "PRICESMART"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -69.91321,
+                    18.46727
+                ]
+            }
+        },
+            {
+            "type": "Feature",
+            "properties": {
+                "name": "PLAZA JUAN BARON"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -69.89283128095232,
+                    18.46513358331326 
+                ]
+            }
+        }
+    ]
+}

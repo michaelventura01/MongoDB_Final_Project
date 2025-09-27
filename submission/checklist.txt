@@ -1,0 +1,11 @@
+# Submission Checklist
+
+- [X] Modelo (PDF/MD) con diagrama simple (embebido vs referenciado).
+- [X] Scripts 01–06 ejecutados sin errores (adjuntar salida o capturas).
+- [X] `$lookup` funcionando (evidencias).
+- [X] Geoespacial: índice + `$near` y `$geoWithin` OK.
+- [X] Agregaciones: al menos 3 pipelines documentados.
+- [X] Validación: políticas aplicadas y demo de inválidos.
+- [X] Backup/Restore: comandos ejecutados (local o Atlas).
+- [X] Compass/Atlas: evidencias de uso.
+- [X] README con comandos finales usados por el equipo.
